@@ -95,3 +95,24 @@ body {
     margin-top: 30px;
     margin-bottom: 30px;
 }
+
+
+@media (max-width: 768px) {
+    body {
+        background-image: url("imagens/fundo-mobile.jpg");
+        background-size: cover;
+        background-position: center top;
+        background-repeat: no-repeat;
+        min-height: 100dvh;
+    }
+    .corpo-central button {
+        width: 85%;
+        max-width: 350px;
+        height: 60px;
+        font-size: 1.1rem;
+    }
+
+    .corpo-central > div {
+        margin-bottom: 14px;
+    }
+}
