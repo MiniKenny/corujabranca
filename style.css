@@ -115,4 +115,16 @@ body {
     .corpo-central > div {
         margin-bottom: 14px;
     }
+    #tiktok {
+        width: 80px;
+        height: 80px;
+    }
+    #whatsapp {
+        width: 80px;
+        height: 80px;
+    }
+    #instagram {
+        width: 80px;
+        height: 80px;
+    }
 }
