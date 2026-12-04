@@ -118,13 +118,28 @@ body {
     #tiktok {
         width: 80px;
         height: 80px;
+        background-image: url("imagens/tiktok-icon.jpg");
+        border-radius: 20%;
+        border-color: #cca79f;
+        border-width: 3px;
+        border-style: solid;
     }
     #whatsapp {
         width: 80px;
         height: 80px;
+        background-image: url("imagens/whatsapp-icon.jpg");
+        border-radius: 20%;
+        border-color: #cca79f;
+        border-width: 3px;
+        border-style: solid;
     }
     #instagram {
         width: 80px;
         height: 80px;
+        background-image: url("imagens/instagram-icon.jpg");
+        border-radius: 20%;
+        border-color: #cca79f;
+          border-width: 3px;
+         border-style: solid;
     }
 }
